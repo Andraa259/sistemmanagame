@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Build output
+.svelte-kit/
+build/
+frontend/android/app/src/main/assets/public/
+
+# Local IDE / Android
+.idea/
+.gradle/
+local.properties
